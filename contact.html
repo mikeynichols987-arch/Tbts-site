@@ -1,10 +1,88 @@
 <!DOCTYPE html>
-<html><body>
-<h1>Contact</h1>
-<p>2Blest2Stress Services<br>
-3811 Stanolind Ave<br>
-Midland, TX 79707<br>
-Phone: 432-897-6078<br>
-Email: Mikeynichols987@gmail.com</p>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &amp; Free Estimates | 2Blest2Stress Services</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="brand" href="index.html">2Blest2Stress <span>Services</span></a>
+<nav aria-label="Main navigation">
 <a href="index.html">Home</a>
-</body></html>
+<a href="services.html">Services</a>
+<a href="contact.html" aria-current="page">Contact</a>
+<a href="refund-policy.html">Refund Policy</a>
+<a href="terms-of-service.html">Terms</a>
+<a href="privacy-policy.html">Privacy</a>
+</nav>
+</div>
+</header>
+<main class="wrap page contact-grid">
+<section aria-labelledby="contact-heading">
+<p class="eyebrow">Midland, Texas</p>
+<h1 id="contact-heading">Contact</h1>
+<p>2Blest2Stress Services<br>
+Owner: Michael Royce<br>
+Midland, Texas 79707<br>
+Phone: <a href="tel:+14328976078">432-897-6078</a><br>
+Email: <a href="mailto:2blest2stress2@gmail.com">2blest2stress2@gmail.com</a></p>
+<div class="actions">
+<a class="button button-outline" href="tel:+14328976078">Call</a>
+<a class="button button-outline" href="sms:+14328976078">Text</a>
+</div>
+</section>
+<section class="card estimate" id="estimate" aria-labelledby="estimate-heading">
+<h2 id="estimate-heading">Request a Free Estimate</h2>
+<p>Tell us what you need help with and how you’d like us to reach you. All fields are required except the photo.</p>
+<form class="form-grid" name="estimate-request" method="POST" action="/estimate-thank-you" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="estimate-request">
+<p class="honeypot" hidden><label>Leave this blank <input name="bot-field" type="text" tabindex="-1" autocomplete="off"></label></p>
+<label class="field">Customer name
+<input type="text" name="name" autocomplete="name" required>
+</label>
+<label class="field">Phone number
+<input type="tel" name="phone" autocomplete="tel" required>
+</label>
+<label class="field">Email address
+<input type="email" name="email" autocomplete="email" required>
+</label>
+<label class="field">Preferred contact method
+<select name="preferred-contact" required>
+<option value="">Choose a method</option>
+<option>Phone call</option>
+<option>Text message</option>
+<option>Email</option>
+</select>
+</label>
+<label class="field full-width">Type of service needed
+<select name="service" required>
+<option value="">Choose a service</option>
+<option>General Contracting</option>
+<option>Remodeling &amp; Repairs</option>
+<option>Flooring &amp; Tile</option>
+<option>Painting</option>
+<option>Fencing &amp; Landscaping</option>
+<option>Property Maintenance</option>
+<option>Mobile Automotive Paint &amp; Body</option>
+<option>Other Services</option>
+</select>
+</label>
+<label class="field full-width">Project or repair description
+<textarea name="description" rows="5" required></textarea>
+</label>
+<div class="field full-width">
+<label for="project-photo">Project photo <span class="optional">(optional)</span></label>
+<input id="project-photo" type="file" name="photo" accept="image/*" aria-describedby="photo-help">
+<p class="field-help" id="photo-help">One image under 7 MB. Please leave out faces, license plates, documents, and other personal details.</p>
+</div>
+<div class="full-width">
+<button class="button button-primary" type="submit">Send Estimate Request <span aria-hidden="true">→</span></button>
+</div>
+</form>
+</section>
+</main>
+</body>
+</html>
